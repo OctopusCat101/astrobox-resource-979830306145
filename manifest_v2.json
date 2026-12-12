@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "979830306145",
+    "restype": "watchface",
+    "name": "Chem",
+    "description": "面向小米手环9/10的模块加载器",
+    "preview": [
+      "media/屏幕截图 2026-12-12 163534.png",
+      "media/屏幕截图 2026-12-12 163510.png",
+      "media/屏幕截图 2026-12-12 163541.png",
+      "media/屏幕截图 2026-12-12 153156.png"
+    ],
+    "icon": "media/chem.png",
+    "cover": "media/chem-cover.png",
+    "author": [
+      {
+        "name": "JellyCat101",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "0.10.0",
+      "file_name": "downloads/Chem-Band9-3.1.35.face",
+      "versionCode": 2560
+    },
+    "xmb10nfc": {
+      "version": "0.10.0",
+      "file_name": "downloads/Chem-Band10NFC-3.1.28.face",
+      "versionCode": 2560
+    },
+    "xmb10": {
+      "version": "0.10.0",
+      "file_name": "downloads/Chem-Band10NFC-3.1.28.face",
+      "versionCode": 2560
+    }
+  },
+  "ext": {}
+}
